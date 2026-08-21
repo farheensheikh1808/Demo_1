@@ -1,0 +1,18 @@
+// git init
+// git add .
+// git commit -m "first commit"
+// git branch -Main
+// git remote add https://github.com/farheensheikh1808/Source_and_code_batch
+// git puch -u origin main 
+
+//  console.log("hello World") 
+
+
+
+
+
+
+
+
+
+
